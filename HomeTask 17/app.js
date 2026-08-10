@@ -115,12 +115,7 @@ console.log(result);
 
 //Task 9
 
-let isContinue = true;
-let result1 = "";
-//const userInputNumberForOperation = prompt("Введите число: ");
-while (isContinue) {
-  isContinue = false;
-}
+//Не до конца понял условия, как нужно сделать!
 
 //Task 10
 
